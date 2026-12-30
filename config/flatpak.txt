@@ -1,1 +1,5 @@
 dev.zed.Zed
+cc.arduino.IDE2
+com.orama_interactive.Pixelorama
+com.prusa32.PrusaSlicer
+pro.chronicler.Chronicler
