@@ -7,7 +7,6 @@ krita
 libation
 yt-dlp
 steam
-code
 obsidian
 kdenlive
 remmina

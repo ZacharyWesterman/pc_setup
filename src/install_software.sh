@@ -70,6 +70,19 @@ install_snap_packages() {
     done
 }
 
+install_flatpak_packages() {
+    if ! is_installed flatpak; then
+        echo "ERROR: Flatpak is not installed. Skipping flatpak installs."
+        return 1
+    fi
+
+    sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+    for i in $(cat ../config/flatpak.txt); do
+        sudo flatpak install "$i" -y
+    done
+}
+
 # First update apt and upgrade any packages
 sudo apt update
 sudo apt upgrade -y

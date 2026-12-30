@@ -25,7 +25,7 @@ gsettings set org.gnome.shell.app-switcher current-workspace-only true
 gsettings set org.gnome.desktop.input-sources xkb-options "['compose:ralt']"
 
 # Set default list of applications to show in side bar
-gsettings set org.gnome.shell favorite-apps "['firefox_firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Ptyxis.desktop', 'code_code.desktop', 'obsidian_obsidian.desktop', 'noisetorch.desktop']"
+gsettings set org.gnome.shell favorite-apps "['firefox_firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Ptyxis.desktop', 'dev.zed.Zed.desktop', 'obsidian_obsidian.desktop', 'obsidian.desktop', 'noisetorch.desktop', 'pro.chronicler.Chronicler.desktop', 'com.prusa3d.PrusaSlicer.desktop']"
 
 # Set up filesystem
 ./src/filesystem.sh

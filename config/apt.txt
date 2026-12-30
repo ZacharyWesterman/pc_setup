@@ -6,6 +6,7 @@ curl
 doxygen
 ffmpeg
 firefox
+flatpak
 gimp
 git
 gnupg
@@ -15,6 +16,7 @@ lua5.3
 luarocks
 make
 mongodb-compass https://downloads.mongodb.com/compass/mongodb-compass_1.49.12_amd64.deb
+nmap
 openjdk-25-jre
 python-is-python3
 python3
@@ -26,4 +28,3 @@ vim
 wget
 wine
 zip
-nmap
